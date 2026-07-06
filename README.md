@@ -83,5 +83,5 @@ MIT License - see [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-- Built with ❤️ using LangChain and OpenAI
+- Built with Maliha using LangChain and OpenAI
 - Inspired by modern RAG architectures
